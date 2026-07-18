@@ -35,34 +35,6 @@ and high-performance applications using Java ecosystem technologies.
 
 # 📌 Featured Projects
 
-## 🎬 Netflix-RDG
-Scalable backend architecture inspired by Netflix systems.
-
-### Features
-- JWT Authentication
-- Redis Caching
-- Kafka Event Streaming
-- Rate Limiting
-- Circuit Breaker
-- API Gateway
-
----
-
-## 🛒 Distributed Order System
-Microservices-based order processing system using Kafka.
-
-### Tech Used
-- Spring Boot
-- Kafka
-- PostgreSQL
-- Docker
-
----
-
-## ⚡ Distributed Rate Limiter
-Built token bucket/sliding window rate limiter for high traffic APIs.
-
----
 
 ## 🔐 Auth Service
 Authentication & authorization service with:
@@ -99,7 +71,7 @@ Authentication & authorization service with:
 
 - GitHub: https://github.com/YOUR_USERNAME
 - LinkedIn: https://linkedin.com/in/YOUR_LINK
-- Email: yourmail@gmail.com
+- Email: roybapppa1999@gmail.com
 
 ---
 
