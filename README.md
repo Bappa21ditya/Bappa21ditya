@@ -56,9 +56,6 @@ Authentication & authorization service with:
 ---
 
 # 📫 Connect With Me
-
-- GitHub: https://github.com/YOUR_USERNAME
-- LinkedIn: https://linkedin.com/in/YOUR_LINK
 - Email: roybapppa1999@gmail.com
 
 ---
